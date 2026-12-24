@@ -3,8 +3,8 @@
  * Stoplist
  *
  * @package           Stoplist
- * @author            Alexander Kadyrov <alexander@kadyrov.dev>
- * @copyright         2020 Alexander Kadyrov
+ * @author            Alex Kadyrov <hi@alexkadyrov.com>
+ * @copyright         2020 Alex Kadyrov
  * @license           GPL-2.0-or-later
  *
  * @wordpress-plugin
@@ -14,8 +14,8 @@
  * Version:           1.0.0
  * Requires at least: 5.1
  * Requires PHP:      7.0
- * Author:            Alexander Kadyrov
- * Author URI:        https://kadyrov.dev/
+ * Author:            Alex Kadyrov
+ * Author URI:        https://alexkadyrov.com
  * Text Domain:       stoplist
  * License:           GPLv2 or later
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
